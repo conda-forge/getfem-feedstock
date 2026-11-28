@@ -1,5 +1,5 @@
 {% set name = "getfem" %}
-{% set version = "5.4.4" %}
+{% set version = "5.6" %}
 
 package:
   name: {{ name }}
@@ -7,10 +7,10 @@ package:
 
 source:
   url: https://github.com/{{ name }}/{{ name }}/archive/refs/tags/v{{ version }}.tar.gz
-  sha256: d552106065afa15146efb5eb179cf0c69b17b170ce153444599d5cccf618f17c
+  sha256: 279a0115b21ddc75099ca9e08ef12d9a21361b947f0de176fb1a636bdbac498c
 
 build:
-  number: 1
+  number: 0
 
 requirements:
   build:
